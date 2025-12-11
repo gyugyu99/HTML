@@ -1,0 +1,27 @@
+*{
+    text-align: center;
+}
+
+html{
+    background-color: #B3B198;
+    font-size: 16px;
+}
+
+body{
+    width: 640px;
+    margin: auto; /*너비에서 남는 여백을 동일하게 분배한다*/
+}
+
+h1{
+    font-size: 68px;
+}
+
+img{
+    width: 200px;
+    height: 200px;
+    border-radius: 100px;
+}
+
+p{
+    font-size: 1.5rem; /*html의 폰트사이즈보다 1.5배*/
+}
